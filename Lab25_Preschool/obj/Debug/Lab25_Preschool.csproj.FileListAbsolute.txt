@@ -1,0 +1,11 @@
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\bin\Debug\Lab25_Preschool.exe.config
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\bin\Debug\Lab25_Preschool.exe
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\bin\Debug\Lab25_Preschool.pdb
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\bin\Debug\System.Data.SQLite.dll
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Preschool.csproj.AssemblyReference.cache
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Preschool.Properties.Resources.resources
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Preschool.csproj.GenerateResource.cache
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Preschool.csproj.CoreCompileInputs.cache
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Pr.673EC0C5.Up2Date
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Preschool.exe
+C:\Users\Rostyslav\source\repos\Lab25_Preschool\Lab25_Preschool\obj\Debug\Lab25_Preschool.pdb

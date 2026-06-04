@@ -1,0 +1,110 @@
+<?xml version="1.0" standalone="yes"?>
+<Preschool>
+  <xs:schema id="Preschool" xmlns="" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xs:element name="Preschool" msdata:IsDataSet="true" msdata:UseCurrentLocale="true">
+      <xs:complexType>
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+          <xs:element name="groups">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="gid" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" type="xs:int" />
+                <xs:element name="name" type="xs:string" minOccurs="0" />
+                <xs:element name="teacher" type="xs:string" minOccurs="0" />
+                <xs:element name="capacity" type="xs:int" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+          <xs:element name="children">
+            <xs:complexType>
+              <xs:sequence>
+                <xs:element name="cid" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="1" type="xs:int" />
+                <xs:element name="full_name" type="xs:string" minOccurs="0" />
+                <xs:element name="birth_date" type="xs:string" minOccurs="0" />
+                <xs:element name="group_id" type="xs:int" minOccurs="0" />
+                <xs:element name="parent" type="xs:string" minOccurs="0" />
+                <xs:element name="phone" type="xs:string" minOccurs="0" />
+                <xs:element name="fee_paid" type="xs:boolean" minOccurs="0" />
+              </xs:sequence>
+            </xs:complexType>
+          </xs:element>
+        </xs:choice>
+      </xs:complexType>
+      <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//groups" />
+        <xs:field xpath="gid" />
+      </xs:unique>
+      <xs:unique name="children_Constraint1" msdata:ConstraintName="Constraint1" msdata:PrimaryKey="true">
+        <xs:selector xpath=".//children" />
+        <xs:field xpath="cid" />
+      </xs:unique>
+    </xs:element>
+    <xs:annotation>
+      <xs:appinfo>
+        <msdata:Relationship name="group_children" msdata:parent="groups" msdata:child="children" msdata:parentkey="gid" msdata:childkey="group_id" />
+      </xs:appinfo>
+    </xs:annotation>
+  </xs:schema>
+  <groups>
+    <gid>1</gid>
+    <name>Сонечко</name>
+    <teacher>Коваль О.І.</teacher>
+    <capacity>20</capacity>
+  </groups>
+  <groups>
+    <gid>2</gid>
+    <name>Промінець</name>
+    <teacher>Сердюк Н.В.</teacher>
+    <capacity>18</capacity>
+  </groups>
+  <groups>
+    <gid>3</gid>
+    <name>Веселка</name>
+    <teacher>Бондар Т.А.</teacher>
+    <capacity>22</capacity>
+  </groups>
+  <children>
+    <cid>1</cid>
+    <full_name>Петренко Дарина</full_name>
+    <birth_date>2021-03-15</birth_date>
+    <group_id>1</group_id>
+    <parent>Петренко О.М.</parent>
+    <phone>050-111-2233</phone>
+    <fee_paid>true</fee_paid>
+  </children>
+  <children>
+    <cid>2</cid>
+    <full_name>Савченко Андрій</full_name>
+    <birth_date>2020-07-22</birth_date>
+    <group_id>1</group_id>
+    <parent>Савченко І.В.</parent>
+    <phone>067-222-3344</phone>
+    <fee_paid>false</fee_paid>
+  </children>
+  <children>
+    <cid>3</cid>
+    <full_name>Козак Марина</full_name>
+    <birth_date>2022-01-10</birth_date>
+    <group_id>2</group_id>
+    <parent>Козак Н.С.</parent>
+    <phone>073-333-4455</phone>
+    <fee_paid>true</fee_paid>
+  </children>
+  <children>
+    <cid>4</cid>
+    <full_name>Грищенко Вадим</full_name>
+    <birth_date>2021-11-05</birth_date>
+    <group_id>3</group_id>
+    <parent>Грищенко В.П.</parent>
+    <phone>063-444-5566</phone>
+    <fee_paid>true</fee_paid>
+  </children>
+  <children>
+    <cid>5</cid>
+    <full_name>Бойко Софія</full_name>
+    <birth_date>2022-06-30</birth_date>
+    <group_id>2</group_id>
+    <parent>Бойко Л.М.</parent>
+    <phone>050-555-6677</phone>
+    <fee_paid>true</fee_paid>
+  </children>
+</Preschool>
